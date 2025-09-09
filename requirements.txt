@@ -1,0 +1,12 @@
+torch
+transformers
+sentence-transformers
+numpy
+scikit-learn
+flask
+flask-cors
+plotly
+pandas
+seaborn
+matplotlib
+requests
